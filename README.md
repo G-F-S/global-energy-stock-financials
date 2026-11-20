@@ -78,3 +78,36 @@ Below is a detailed summary of what each query in the repository executes and it
 ### Executing Analytics
 1. Open `Stock Project - visualization queries.sql`.
 2. Run any desired analytical query block to inspect liquidity, profitability, leverage, or cash flow outputs.
+
+
+## 📊 Power BI Financial Dashboard (2021–2025)
+
+An interactive 3-page Power BI report analyzing the financial performance, capital structure, and cash generation of **10 major global energy companies** (`BP`, `COP`, `CVX`, `ENI`, `EOG`, `EQNR`, `OXY`, `SHEL`, `TTE`, `XOM`) across **North America** and **Europe** from **2021 to 2025**.
+
+### 🏗️ Data Modeling & Preparation
+* **Star-Schema Architecture:** Connected fact tables (`Balance Sheet`, `Income Statement`, `Cash Flow Statement`) to a central dimensional lookup table (`stock metadata`) via active `1:*` relationships on `Ticker` to enable seamless cross-filtering by **Region** (`Europe` vs. `North America`) and company.
+* **Interactive Slicers:** Every report page includes synchronized filtering by `Fiscal Year`, `Region`, and `Ticker`, with custom visual interactions configured to preserve multi-year trend lines (`2021–2025`) when a single year is selected.
+
+---
+
+### 📑 Report Pages & Key Visualizations
+
+#### 1. Balance Sheet
+* **KPI Cards:** Total Assets, Total Liabilities, Working Capital, and Net Debt.
+* **Visuals:**
+  * **Total Assets by Company & Region:** Clustered column ranking highlighting asset scale across North American and European peers.
+  * **Capital Structure Breakdown:** 100% stacked bar chart comparing `Common Size Liabilities` vs. `Common Size Equity`.
+  * **Liquidity & Leverage Analysis:** Multi-year `Current Ratio` trend line (`2021–2025`) alongside a `Debt to Assets` company ranking and full financial statement table.
+
+#### 2. Income Statement
+* **KPI Cards:** Total Revenue, Operating Income, EBITDA, Net Income, and EPS.
+* **Visuals:**
+  * **Profitability Ranking:** Horizontal bar chart ranking `Net Income` by ticker for the selected fiscal year.
+  * **Top-Line to Bottom-Line Comparison:** Clustered bar chart comparing `Total Revenue`, `EBITDA`, and `Net Income` side-by-side.
+  * **Margin Efficiency & Earnings Trend:** Percentage comparison of `Operating Margin` vs. `Common Size Net Income` (`%`), multi-year `EPS` trajectory (`2021–2025`), and granular P&L table.
+
+#### 3. Cash Flow Statement
+* **KPI Cards:** Free Cash Flow, Capital Expenditures, Operating Cash Flow, and Net Change in Cash.
+* **Visuals:**
+  * **Free Cash Flow Ranking & Multi-Year Trend:** Horizontal bar ranking by ticker paired with a `2021–2025` Free Cash Flow trajectory chart.
+  * **Cash Generation vs. Reinvestment:** Clustered column chart comparing `Operating Cash Flow`, `Capital Expenditures`, and `Free Cash Flow` per company, supported by a complete cash flow ledger.
