@@ -1,0 +1,11 @@
+Ticker,Stock_Name,Sector,Industry,Region,Currency
+BP,"BP plc",Energy,"Integrated Oil & Gas",Europe,USD
+COP,ConocoPhillips,Energy,"Exploration & Production","North America",USD
+CVX,"Chevron Corporation",Energy,"Integrated Oil & Gas","North America",USD
+ENI,"Eni S.p.A.",Energy,"Integrated Oil & Gas",Europe,USD
+EOG,"EOG Resources, Inc.",Energy,"Exploration & Production","North America",USD
+EQNR,"Equinor ASA",Energy,"Integrated Oil & Gas",Europe,USD
+OXY,"Occidental Petroleum Corp.",Energy,"Exploration & Production","North America",USD
+SHEL,"Shell plc",Energy,"Integrated Oil & Gas",Europe,USD
+TTE,"TotalEnergies SE",Energy,"Integrated Oil & Gas",Europe,USD
+XOM,"Exxon Mobil Corporation",Energy,"Integrated Oil & Gas","North America",USD
